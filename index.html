@@ -1,524 +1,429 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FO Énergie UFPI — Votre syndicat dans le secteur de l'énergie</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Attrape-NR · FO UFPI</title>
+<meta name="description" content="Une pause chocolat chaud offerte par FO UFPI pour Noël.">
+<style>
+:root{--blue:#019CDA;--green:#29B193;--blue-deep:#0A6FA3;--green-deep:#17806C;--dark:#1A1A1A;--navy:#0B3C5D;--yellow:#FFB700;--soft:#EAF6FB}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Poppins","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--dark);background:#fff;line-height:1.55}
+a{color:var(--blue-deep)}
+.topbar{background:var(--dark);color:#fff;text-align:center;font-size:.85rem;padding:8px 16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar a{color:#FFD66B;font-weight:700;text-decoration:none}
+.head{background:#fff;border-bottom:3px solid var(--blue);padding:10px 24px}
+.head-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.head a.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy);font-weight:800}
+.head .logo-box{background:linear-gradient(135deg,var(--navy),var(--blue-deep));border-radius:12px;padding:6px 10px;display:flex;align-items:center}
+.head .logo-box img{height:48px;width:auto;display:block}
+.head nav{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;font-weight:600;font-size:.92rem}
+.head nav a{text-decoration:none;color:var(--navy)}
+.head nav a:hover{color:var(--blue)}
+.head nav a.btn{background:var(--blue);color:#fff;padding:8px 18px;border-radius:999px}
+.head nav a.btn:hover{background:var(--navy);color:#fff}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--blue-deep) 100%);color:#fff;padding:clamp(36px,6vw,64px) 24px;text-align:center}
+.hero p.eyebrow{margin:0 0 8px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;color:#FFD66B}
+.hero h1{margin:0;font-size:clamp(2rem,6vw,3.2rem);line-height:1.1}
+.hero p.lead{margin:14px auto 0;max-width:640px;color:#EAF4FF;font-size:clamp(1rem,2.2vw,1.15rem)}
+main{max-width:760px;margin:0 auto;padding:32px 16px 56px}
+main .intro{margin:0;text-align:center}
+.back{max-width:760px;margin:0 auto;padding:0 16px 40px;text-align:center}
+.back a{display:inline-block;background:var(--green-deep);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 26px}
+.back a:hover{background:var(--navy)}
+footer{background:var(--dark);color:#D9E2EA;padding:32px 24px;font-size:.9rem}
+footer .in{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:20px 48px;justify-content:space-between}
+footer h2{margin:0 0 8px;font-size:1rem;color:#fff}
+footer a{color:#9FD8F0;text-decoration:none;display:block;margin:2px 0}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .copy{max-width:1100px;margin:20px auto 0;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;font-size:.82rem;color:#A9B7C2}
+
+/* ===== Attrape-NR ===== */
+.fo-nr{max-width:460px;margin:20px auto 0;font-family:"Arial Rounded MT Bold","Nunito","Trebuchet MS",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.fo-nr *{box-sizing:border-box}
+.fo-nr-top{display:flex;align-items:center;gap:8px;margin:0 0 8px}
+.fo-nr-pill{flex:1;text-align:center;background:#fff;color:#0B3C5D;border:3px solid #0B3C5D;border-radius:999px;padding:5px 8px;font-size:18px;font-weight:900;box-shadow:0 3px 0 #0B3C5D;white-space:nowrap}
+.fo-nr-pill b{font-weight:900}
+.fo-nr-snd{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:#FFD34D;border:3px solid #0B3C5D;box-shadow:0 3px 0 #0B3C5D;font-size:20px;cursor:pointer;padding:0;line-height:1}
+.fo-nr-snd:focus-visible,.fo-nr-btn:focus-visible,.fo-nr canvas:focus-visible{outline:4px solid #FFB700;outline-offset:3px}
+.fo-nr-bar{height:14px;background:#fff;border:3px solid #0B3C5D;border-radius:999px;overflow:hidden;margin:0 0 10px}
+.fo-nr-bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#29B193,#7EE0C8);border-radius:999px}
+.fo-nr-bar.low i{background:linear-gradient(90deg,#E30613,#FF7A59)}
+.fo-nr-stage{position:relative;height:560px;border-radius:26px;overflow:hidden;border:4px solid #0B3C5D;box-shadow:0 6px 0 #0B3C5D;touch-action:none;user-select:none;-webkit-user-select:none;background:radial-gradient(circle at 20% 10%,rgba(255,255,255,.28),transparent 40%),radial-gradient(circle at 85% 30%,rgba(255,211,77,.22),transparent 35%),linear-gradient(180deg,#2B2F9E 0%,#019CDA 55%,#7EE0C8 100%);background-size:140% 140%,140% 140%,100% 100%;animation:fonrbg 14s ease-in-out infinite alternate}
+@supports (height:100dvh){.fo-nr-stage{height:clamp(420px,calc(100dvh - 250px),680px)}}
+.fo-nr canvas{position:absolute;top:0;left:0;width:100%;height:100%;display:block;cursor:ew-resize}
+.fo-nr-combo{position:absolute;top:10px;left:50%;transform:translateX(-50%);background:#FFD34D;color:#3A2300;border:3px solid #0B3C5D;border-radius:999px;padding:4px 16px;font-size:20px;font-weight:900;box-shadow:0 3px 0 #0B3C5D;pointer-events:none;animation:fonrpop .5s ease-out}
+.fo-nr-combo[hidden]{display:none}
+.fo-nr-ov{position:absolute;top:0;right:0;bottom:0;left:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:18px;text-align:center;background:rgba(18,20,90,.84)}
+.fo-nr-ov[hidden]{display:none}
+.fo-nr-end{background:rgba(18,20,90,.55)}
+.fo-nr-logo{font-size:44px;line-height:.95;font-weight:900;color:#fff;letter-spacing:1px;text-shadow:0 4px 0 #E30613,0 9px 0 rgba(0,0,0,.3);animation:fonrb 1.7s ease-in-out infinite}
+.fo-nr-logo span{display:block;font-size:84px;color:#FFD34D;text-shadow:0 5px 0 #E30613,0 11px 0 rgba(0,0,0,.3)}
+.fo-nr-card{background:#fff;color:#0B3C5D;border:4px solid #0B3C5D;border-radius:22px;padding:14px 16px;box-shadow:0 5px 0 #0B3C5D;width:100%;max-width:330px}
+.fo-nr-card p{margin:8px 0 0;font-size:15px;line-height:1.35;color:#0B3C5D}
+.fo-nr-how{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;gap:6px}
+.fo-nr-how li{flex:1;font-size:13px;line-height:1.2;font-weight:900}
+.fo-nr-how i{display:block;font-style:normal;font-size:34px;margin-bottom:4px}
+.fo-nr-btn{background:linear-gradient(#FFE27A,#FFB700);color:#3A2300;border:3px solid #0B3C5D;border-bottom-width:7px;border-radius:999px;padding:12px 38px;font-family:inherit;font-size:26px;font-weight:900;letter-spacing:1px;cursor:pointer;animation:fonrpulse 1.3s ease-in-out infinite}
+.fo-nr-btn:active{transform:translateY(3px);border-bottom-width:4px}
+.fo-nr-link{color:#fff;font-size:15px;font-weight:900;text-decoration:underline}
+.fo-nr-medal{font-size:64px;line-height:1;animation:fonrb 1.2s ease-in-out infinite}
+.fo-nr-big{font-size:54px;line-height:1;font-weight:900;color:#E30613}
+.fo-nr-big small{font-size:22px;color:#0B3C5D}
+.fo-nr-new{display:inline-block;background:#FFD34D;border:3px solid #0B3C5D;border-radius:999px;padding:3px 14px;font-weight:900;font-size:15px;margin-top:8px;transform:rotate(-3deg)}
+.fo-nr-new[hidden]{display:none}
+.fo-nr-end h2{margin:0;font-size:26px;font-weight:900;color:#0B3C5D}
+.fo-nr-msg{min-height:28px;margin:10px 0 0;text-align:center;font-weight:900;font-size:17px;color:#0B3C5D}
+.fo-nr-legend{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:14px;line-height:1.25}
+.fo-nr-legend li{background:#F1F6FA;border-radius:14px;padding:8px 10px}
+.fo-nr-note{font-size:13px;opacity:.8;margin:12px 0 0}
+@keyframes fonrbg{from{background-position:0 0,100% 0,0 0}to{background-position:100% 100%,0 100%,0 0}}
+@keyframes fonrb{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1.5deg)}}
+@keyframes fonrpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes fonrpop{from{transform:translateX(-50%) scale(.4)}to{transform:translateX(-50%) scale(1)}}
+@media (prefers-reduced-motion:reduce){.fo-nr-stage,.fo-nr-logo,.fo-nr-btn,.fo-nr-medal,.fo-nr-combo{animation:none}}
+.fo-nr-lock{max-width:460px;margin:20px auto 0;text-align:center;background:#fff;color:#0B3C5D;border:4px solid #0B3C5D;border-radius:22px;padding:26px 20px;box-shadow:0 5px 0 #0B3C5D;font-family:"Arial Rounded MT Bold","Nunito","Trebuchet MS",system-ui,sans-serif}
+.fo-nr-lock .fo-nr-lock-ico{font-size:56px;line-height:1;margin:0 0 8px}
+.fo-nr-lock h2{margin:0 0 8px;font-size:24px;font-weight:900;color:#0B3C5D}
+.fo-nr-lock p{margin:0 0 16px;font-size:16px;line-height:1.4;color:#0B3C5D}
+.fo-nr-lock a{display:inline-block;background:linear-gradient(#FFE27A,#FFB700);color:#3A2300;border:3px solid #0B3C5D;border-bottom-width:7px;border-radius:999px;padding:10px 26px;font-size:18px;font-weight:900;line-height:1.2;text-decoration:none}
+.fo-nr-lock a:focus-visible{outline:4px solid #FFB700;outline-offset:3px}
+@media(max-width:640px){.head nav a:not(.btn){display:none}}
+</style>
 </head>
 <body>
+<div class="topbar"><strong>Agir, ne pas subir !</strong> · <a href="https://fo-ufpi.fr/calendrier-avent/">Calendrier de l’Avent : une astuce par jour</a></div>
+<header class="head"><div class="head-in">
+<a class="logo" href="https://fo-ufpi.fr/" aria-label="FO UFPI, retour au site"><span class="logo-box"><img src="https://i0.wp.com/fo-ufpi.fr/wp-content/uploads/2026/10/fo-blanc2.png?fit=350%2C500&amp;ssl=1" alt="FO UFPI" width="34" height="48"></span><span>FO UFPI</span></a>
+<nav aria-label="Navigation">
+<a href="https://fo-ufpi.fr/">Accueil</a>
+<a href="https://fo-ufpi.fr/actualites/">Actualités</a>
+<a href="https://fo-ufpi.fr/outils/">Outils</a>
+<a href="https://fo-ufpi.fr/radio-fm-go/">Radio FM GO</a>
+<a class="btn" href="https://fo-ufpi.fr/adherer/">Adhérer</a>
+</nav></div></header>
 
-  <!-- HEADER -->
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="header-logo">
-        <img src="logo_fo_ufpi.jpeg" alt="FO Énergie UFPI" class="logo-ufpi" />
-      </div>
-      <nav class="header-nav">
-        <a href="#concret">Ce qu'on fait pour vous</a>
-        <a href="#qui">Vos représentants</a>
-        <a href="#bureau">Le bureau</a>
-        <a href="#faq">Vos questions</a>
-        <a href="#rejoins">Nous rejoindre</a>
-      </nav>
-      <div class="header-devise">
-        <span class="devise-text">Agir, <em>ne pas subir !</em></span>
-      </div>
-    </div>
-  </header>
+<section class="hero">
+<p class="eyebrow">Pause chocolat chaud</p>
+<h1>Attrape-NR</h1>
+<p class="lead">Un cadeau de Noël de l’équipe FO UFPI : quelques secondes de détente entre deux dossiers.</p>
+</section>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-content">
-      <div class="hero-text">
-        <p class="hero-eyebrow">FO Énergie UFPI</p>
-        <h1 class="hero-title">
-          Un syndicat<br />
-          à vos côtés,<br />
-          <span class="highlight-red">chaque jour</span>
-        </h1>
-        <p class="hero-subtitle">
-          Salaire, conditions de travail, droits, protection… 
-          Découvrez comment FO Énergie UFPI agit concrètement 
-          pour vous dans votre vie professionnelle.
-        </p>
-        <a href="#concret" class="btn-hero">Découvrir nos actions</a>
-      </div>
-      <div class="hero-bubbles-wrap">
-        <div class="bubbles-canvas" id="bubblesCanvas">
-          <!-- Logo central -->
-          <div class="bubble-center">
-            <img src="logo_fo_ufpi.jpeg" alt="FO Énergie UFPI" class="bubble-logo" />
-          </div>
-          <!-- Bulles mots-clés — animées en JS -->
-          <div class="bubble b-red b1">Salaires</div>
-          <div class="bubble b-blue b2">Droits</div>
-          <div class="bubble b-teal b3">Protection</div>
-          <div class="bubble b-red b4">Négociation</div>
-          <div class="bubble b-blue b5">Sécurité</div>
-          <div class="bubble b-teal b6">Formation</div>
-          <div class="bubble b-red b7">Conditions<br>de travail</div>
-          <div class="bubble b-blue b8">Retraite</div>
-        </div>
-      </div>
-    </div>
+<main>
+<p class="intro">Pour une fois, les NR tombent du ciel : attrape-en un maximum en 45 secondes, esquive les pièges du quotidien et bats ton record. Ton meilleur résultat reste uniquement sur ton appareil.</p>
 
-    <!-- Bandeau valeurs -->
-    <div class="hero-values">
-      <div class="value-item">
-        <span class="value-icon">🤝</span>
-        <span>Solidarité</span>
-      </div>
-      <div class="value-sep"></div>
-      <div class="value-item">
-        <span class="value-icon">⚖️</span>
-        <span>Indépendance</span>
-      </div>
-      <div class="value-sep"></div>
-      <div class="value-item">
-        <span class="value-icon">💪</span>
-        <span>Efficacité</span>
-      </div>
-      <div class="value-sep"></div>
-      <div class="value-item">
-        <span class="value-icon">🔍</span>
-        <span>Transparence</span>
-      </div>
-    </div>
-  </section>
+<div id="fo-nr" class="fo-nr">
+<div class="fo-nr-top">
+<span class="fo-nr-pill">⭐ <b class="fo-nr-score">0</b></span>
+<span class="fo-nr-pill">⏱ <b class="fo-nr-time">45</b></span>
+<span class="fo-nr-pill">🏆 <b class="fo-nr-best">0</b></span>
+<button type="button" class="fo-nr-snd" aria-pressed="false" aria-label="Activer le son">🔇</button>
+</div>
+<div class="fo-nr-bar"><i></i></div>
+<div class="fo-nr-stage">
+<canvas tabindex="0" role="img" aria-label="Zone de détente Attrape-NR. Déplace le panier FO avec le doigt, la souris ou les flèches gauche et droite."></canvas>
+<div class="fo-nr-combo" hidden></div>
+<div class="fo-nr-ov fo-nr-start">
+<div class="fo-nr-logo">ATTRAPE<span>NR</span></div>
+<div class="fo-nr-card"><ul class="fo-nr-how"><li><i>🔵</i>Attrape les NR</li><li><i>⏰</i>Évite les pièges</li><li><i>🛡️</i>Prends les bonus</li></ul><p>Glisse le doigt (ou ← →) pour bouger le panier. 45 secondes chrono !</p></div>
+<button type="button" class="fo-nr-btn">C’EST PARTI !</button>
+</div>
+<div class="fo-nr-ov fo-nr-end" hidden>
+<div class="fo-nr-card"><div class="fo-nr-medal"></div><h2></h2><div class="fo-nr-big"><span class="fo-nr-end-n">0</span> <small>NR</small></div><div class="fo-nr-new" hidden>🎉 Nouveau record !</div><p class="fo-nr-end-txt"></p></div>
+<button type="button" class="fo-nr-btn">RECOMMENCER</button>
+<a class="fo-nr-link" href="https://fo-ufpi.fr/grille-ieg/">Simuler ma vraie progression</a>
+</div>
+</div>
+<p class="fo-nr-msg" role="status" aria-live="polite"></p>
+<ul class="fo-nr-legend">
+<li>🔵 <b>NR</b> : +1 NR</li>
+<li>🟡 <b>NR doré</b> : +3 NR</li>
+<li>🟢 <b>Accord signé</b> : tout ralentit 4 s</li>
+<li>🔴 <b>Bouclier FO</b> : annule le prochain piège, ralentissement compris</li>
+<li>⏰ <b>Réunion de 3 h</b> : −2 NR</li>
+<li>📧 <b>Mail de 17 h 59</b> : −1 NR</li>
+<li>🌀 <b>Réorganisation</b> : −2 NR</li>
+<li>🐌 <b>Procédure de validation</b> : ton panier est ralenti 4 s</li>
+<li>🔥 <b>Combo</b> : 5 NR d’affilée = points x2 (jusqu’à x4), un NR raté ou un piège casse le combo</li>
+</ul>
+<p class="fo-nr-note">Moment détente humoristique, sans lien avec une règle de rémunération réelle. Ton record reste uniquement sur ton appareil.</p>
+</div>
+</main>
 
-  <!-- CE QU'ON FAIT POUR VOUS -->
-  <section class="section-concret" id="concret">
-    <div class="container">
-      <div class="section-header reveal">
-        <p class="section-eyebrow">Concrètement</p>
-        <h2 class="section-title">Ce que FO fait <span class="highlight-red">pour vous</span></h2>
-        <p class="section-intro">Que vous soyez adhérent ou non, les représentants FO agissent au quotidien pour améliorer vos conditions de travail et défendre vos droits.</p>
-      </div>
+<div class="back"><a href="https://fo-ufpi.fr/calendrier-avent/">Retour au calendrier de l’Avent</a></div>
 
-      <div class="actions-grid">
+<footer>
+<div class="in">
+<div><h2>FO UFPI</h2><p style="margin:0">Syndicat affilié à la FNEM-FO.<br>« Agir, ne pas subir ! »<br>Campus UFPI Bugey, 01150 Lagnieu<br><a href="mailto:snfo.ufpi@gmail.com">snfo.ufpi@gmail.com</a></p></div>
+<div><h2>Le site</h2><a href="https://fo-ufpi.fr/">Accueil</a><a href="https://fo-ufpi.fr/actualites/">Actualités</a><a href="https://fo-ufpi.fr/nos-dossiers/">Nos dossiers</a><a href="https://fo-ufpi.fr/outils/">Outils</a><a href="https://fo-ufpi.fr/radio-fm-go/">Radio FM GO</a><a href="https://fo-ufpi.fr/votre-equipe-fo/">Votre équipe FO</a></div>
+<div><h2>Pratique</h2><a href="https://fo-ufpi.fr/espace-adherents/">Espace adhérents</a><a href="https://fo-ufpi.fr/adherer/">Adhérer</a><a href="https://fo-ufpi.fr/contact/">Contact</a><a href="https://fo-ufpi.fr/mentions-legales/">Mentions légales</a><a href="https://www.fnem-fo.org/">Notre fédération : FNEM-FO</a></div>
+</div>
+<div class="copy">© 2026 FO UFPI. Page publiée par le syndicat.</div>
+</footer>
 
-        <div class="action-card reveal" data-delay="0">
-          <div class="action-icon-wrap" style="--acolor: #E8202A;">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 24h24M12 16h16M12 32h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="38" cy="34" r="7" fill="currentColor" opacity=".15"/>
-              <path d="M35 34h6M38 31v6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <h3 class="action-title">Négocier vos salaires</h3>
-          <p class="action-text">Chaque année, FO négocie lors des <strong>NAO (Négociations Annuelles Obligatoires)</strong> pour obtenir des augmentations de salaire et des primes. Les accords signés s'appliquent à <strong>tous les salariés</strong>.</p>
-          <div class="action-example">
-            <span class="ex-label">Exemple concret</span>
-            <span>Revalorisation du point d'indice, primes de résultat, intéressement</span>
-          </div>
-        </div>
+<script>
+(function(){
+var root=document.getElementById('fo-nr');
+if(!root){return;}
+var stage=root.querySelector('.fo-nr-stage');
+var cv=root.querySelector('canvas');
+var cx=cv.getContext('2d');
+var W=360,H=560,S=1,DUR=45;
+var FONT='"Arial Rounded MT Bold","Nunito","Trebuchet MS",system-ui,sans-serif';
+var q=function(s){return root.querySelector(s);};
+var elS=q('.fo-nr-score'),elT=q('.fo-nr-time'),elB=q('.fo-nr-best'),elM=q('.fo-nr-msg'),elBar=q('.fo-nr-bar'),elBarI=q('.fo-nr-bar i');
+var elC=q('.fo-nr-combo'),elSnd=q('.fo-nr-snd');
+var ovS=q('.fo-nr-start'),ovE=q('.fo-nr-end');
+var eMed=q('.fo-nr-medal'),eTitle=q('.fo-nr-end h2'),eN=q('.fo-nr-end-n'),eNew=q('.fo-nr-new'),eTxt=q('.fo-nr-end-txt');
+var reduced=false;
+try{reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var TYPES=[
+{k:'nr',w:56,v:1,c:'#019CDA',c2:'#7FD8FF',t:'NR',fc:'#fff'},
+{k:'gold',w:8,v:3,c:'#FFB700',c2:'#FFE98A',t:'NR+',fc:'#3A2300'},
+{k:'deal',w:6,c:'#1FA37F',c2:'#8DF0CF',t:'✓',fc:'#fff'},
+{k:'shield',w:5,c:'#E30613',c2:'#FF8A8A',t:'FO',fc:'#fff'},
+{k:'meet',w:9,v:-2,trap:1,e:'⏰',m:'Réunion de 3 h !'},
+{k:'mail',w:9,v:-1,trap:1,e:'📧',m:'Mail de 17 h 59 !'},
+{k:'reorg',w:5,v:-2,trap:1,e:'🌀',m:'Réorganisation surprise !'},
+{k:'snail',w:7,v:0,trap:1,slow:1,e:'🐌',m:'Procédure de validation !'}
+];
+function ld(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+function sv(k,v){try{localStorage.setItem(k,String(v));}catch(e){}}
+var run=false,left=DUR,score=0,best=parseInt(ld('fo-ufpi-nr-best'),10)||0,items=[],px=W/2,shield=false,slowUntil=0,acc=0,last=0,flash=0,keyL=false,keyR=false,now=0,lastS=-1;
+var tgt=W/2,slowP=0,streak=0,mult=1,parts=[],pops=[],deco=[],mood='',moodT=0,shake=0,cele=0,snd=(ld('fo-ufpi-nr-son')==='1'),AC=null;
+elB.textContent=best;
+function fit(){
+var r=stage.getBoundingClientRect();
+var dpr=Math.min(window.devicePixelRatio||1,2);
+S=r.width/W;if(!(S>0)){S=1;}
+H=r.height/S;
+cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr);
+cx.setTransform(S*dpr,0,0,S*dpr,0,0);
+}
+function mkdeco(){deco=[];for(var i=0;i<16;i++){deco.push({x:Math.random()*W,y:Math.random()*700,r:4+Math.random()*10,s:6+Math.random()*14});}}
+function ac(){if(!AC){try{var C=window.AudioContext||window.webkitAudioContext;if(C){AC=new C();}}catch(e){}}return AC;}
+function tone(f,d,ty,v,dl){
+if(!snd){return;}
+var a=ac();if(!a){return;}
+try{var o=a.createOscillator(),g=a.createGain();var t0=a.currentTime+(dl||0);o.type=ty||'sine';o.frequency.setValueAtTime(f,t0);g.gain.setValueAtTime(0.0001,t0);g.gain.exponentialRampToValueAtTime(v||0.15,t0+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t0+d);o.connect(g);g.connect(a.destination);o.start(t0);o.stop(t0+d+0.05);}catch(e){}
+}
+function vib(ms){if(reduced){return;}try{if(navigator.vibrate){navigator.vibrate(ms);}}catch(e){}}
+function setSnd(on){snd=on;elSnd.textContent=on?'🔊':'🔇';elSnd.setAttribute('aria-pressed',on?'true':'false');elSnd.setAttribute('aria-label',on?'Couper le son':'Activer le son');sv('fo-ufpi-nr-son',on?'1':'0');if(on){var a=ac();if(a){try{a.resume();}catch(e){}}tone(660,.12,'triangle',.15);}}
+elSnd.addEventListener('click',function(){setSnd(!snd);});
+setSnd(snd);
+function wt(t){var p=1-left/DUR;return t.trap?t.w*(1+1.6*p):t.w;}
+function pick(){var tot=0,i;for(i=0;i<TYPES.length;i++){tot+=wt(TYPES[i]);}var r=Math.random()*tot;for(i=0;i<TYPES.length;i++){r-=wt(TYPES[i]);if(r<=0){return TYPES[i];}}return TYPES[0];}
+function spawn(){var p=1-left/DUR;var ty=pick();var sp=(125+200*p+Math.random()*70)*(reduced?0.7:1);items.push({t:ty,x:28+Math.random()*(W-56),y:-30,r:ty.e?24:22,vy:sp,ph:Math.random()*6});}
+function burst(x,y,c,n){if(reduced){n=3;}for(var i=0;i<n;i++){var a=Math.random()*6.2832,s=60+Math.random()*160;parts.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-80,life:0.6+Math.random()*0.3,c:c,r:2+Math.random()*3});}}
+function pop(x,y,t,c){pops.push({x:x,y:y,t:t,c:c,life:0.9});}
+function say(t){elM.textContent=t;}
+function setMood(m){mood=m;moodT=0.55;}
+function updCombo(){if(mult>1){elC.hidden=false;elC.textContent='🔥 COMBO x'+mult;}else{elC.hidden=true;}}
+function tier(s){if(s>=45){return 'Promotion fulgurante !';}if(s>=25){return 'Belle ascension !';}if(s>=10){return 'Bonne progression !';}return 'On échauffe les doigts !';}
+function medal(s){if(s>=45){return '🏆';}if(s>=25){return '🥇';}if(s>=10){return '🥈';}return '🥉';}
+function hit(it){
+var t=it.t,x=it.x,y=it.y;
+if(t.k==='deal'){slowUntil=now+4000;say('Accord signé : tout ralentit !');burst(x,y,t.c,16);pop(x,y-14,'Ralenti !','#9CFFD4');tone(520,.12,'triangle',.18);tone(780,.2,'triangle',.18,.1);setMood('yay');return;}
+if(t.k==='shield'){shield=true;say('Bouclier FO activé !');burst(x,y,t.c,16);pop(x,y-14,'Bouclier !','#FFE27A');tone(660,.14,'square',.08);tone(990,.22,'square',.08,.12);setMood('yay');return;}
+if(t.v>0){
+var om=mult;streak++;mult=Math.min(4,1+Math.floor(streak/5));
+var pts=t.v*mult;score+=pts;elS.textContent=score;
+burst(x,y,t.c,t.k==='gold'?22:10);
+pop(x,y-14,'+'+pts,t.k==='gold'?'#FFE27A':'#fff');
+tone(440+Math.min(streak,20)*28,.1,'triangle',.18);
+if(t.k==='gold'){tone(880,.12,'triangle',.16,.08);tone(1175,.2,'triangle',.16,.16);say('NR doré ! +'+pts);}
+if(mult>om){say('COMBO x'+mult+' !');tone(990,.25,'square',.08,.05);}
+updCombo();setMood('yay');
+return;
+}
+if(shield){shield=false;say('Bouclier FO : piège évité !');burst(x,y,'#FFE27A',14);pop(x,y-14,'Évité !','#FFE27A');tone(740,.12,'square',.08);setMood('yay');return;}
+if(t.slow){slowP=now+4000;streak=0;mult=1;updCombo();say(t.m+' Tu es ralenti !');burst(x,y,'#B38CFF',14);pop(x,y-14,'Ralenti !','#D9C2FF');tone(200,.4,'sawtooth',.14);vib(120);setMood('ouch');return;}
+score=Math.max(0,score+t.v);elS.textContent=score;
+streak=0;mult=1;updCombo();
+say(t.m+' '+t.v+' NR');
+burst(x,y,'#FF4D6D',14);pop(x,y-14,String(t.v).replace('-','−'),'#FF8A8A');
+tone(150,.32,'sawtooth',.16);vib(120);setMood('ouch');
+if(!reduced){flash=0.25;shake=0.3;}
+}
+function end(){
+run=false;items=[];
+var rec=(score>best);
+if(rec){best=score;sv('fo-ufpi-nr-best',best);}
+elB.textContent=best;
+eMed.textContent=medal(score);
+eTitle.textContent=tier(score);
+eN.textContent=score;
+eNew.hidden=!(rec);
+eTxt.textContent='Meilleur résultat sur cet appareil : '+best+' NR.';
+elC.hidden=true;
+ovE.hidden=false;
+ovE.querySelector('.fo-nr-btn').focus();
+if(score>=10){cele=2.2;tone(523,.14,'triangle',.18);tone(659,.14,'triangle',.18,.14);tone(784,.14,'triangle',.18,.28);tone(1047,.3,'triangle',.18,.42);}else{tone(300,.25,'triangle',.15);tone(240,.35,'triangle',.15,.22);}
+if(cele>0){requestAnimationFrame(loop);}else{draw(0);}
+}
+function step(dt){
+left-=dt;
+if(left<=0){left=0;elT.textContent='0';elBarI.style.width='0%';end();return;}
+var p=1-left/DUR;
+acc+=dt;
+var iv=0.68-0.38*p;
+while(acc>=iv){acc-=iv;spawn();}
+var spd=now<slowUntil?0.5:1;
+var mvd=0;if(keyL){mvd-=1;}if(keyR){mvd+=1;}
+tgt+=mvd*440*dt;
+if(tgt<44){tgt=44;}if(tgt>W-44){tgt=W-44;}
+if(now<slowP){var df=tgt-px,mx=95*dt;px+=Math.max(-mx,Math.min(mx,df));}else{px=tgt;}
+var py=H-70,i,it;
+for(i=items.length-1;i>=0;i--){
+it=items[i];it.y+=it.vy*spd*dt;
+if(it.y-it.r>H){if(it.t.v>0){if(streak>0){streak=0;mult=1;updCombo();}}items.splice(i,1);continue;}
+if(it.y+it.r>=py-10){if(it.y-it.r<=py+34){if(Math.abs(it.x-px)<=40+it.r*0.5){hit(it);items.splice(i,1);}}}
+}
+if(left<6){var si=Math.ceil(left);if(si!==lastS){if(si<=5){tone(880,.08,'square',.06);}}}
+var s=Math.ceil(left);if(s!==lastS){elT.textContent=s;lastS=s;}
+elBarI.style.width=(left/DUR*100)+'%';
+if(left<10){elBar.className='fo-nr-bar low';}
+}
+function upd(dt){
+var i,p;
+for(i=parts.length-1;i>=0;i--){p=parts[i];p.life-=dt;if(p.life<=0){parts.splice(i,1);continue;}p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=520*dt;}
+for(i=pops.length-1;i>=0;i--){p=pops[i];p.life-=dt;if(p.life<=0){pops.splice(i,1);continue;}p.y-=46*dt;}
+if(flash>0){flash-=dt;}
+if(shake>0){shake-=dt;}
+if(moodT>0){moodT-=dt;if(moodT<=0){mood='';}}
+if(!reduced){for(i=0;i<deco.length;i++){p=deco[i];p.y-=p.s*dt;if(p.y<-20){p.y=H+20;p.x=Math.random()*W;}}}
+}
+function rr(x,y,w,h,r){cx.beginPath();if(cx.roundRect){cx.roundRect(x,y,w,h,r);}else{cx.rect(x,y,w,h);}}
+function drawItem(it){
+var t=it.t,r=it.r;
+cx.save();cx.translate(it.x,it.y);
+if(!reduced){cx.rotate(Math.sin(it.ph+it.y*0.03)*0.14);}
+cx.fillStyle='rgba(0,0,0,.2)';cx.beginPath();cx.ellipse(0,r*0.95,r*0.8,r*0.26,0,0,6.2832);cx.fill();
+var g=cx.createRadialGradient(-r*0.35,-r*0.4,r*0.1,0,0,r*1.05);
+if(t.trap){g.addColorStop(0,'#7A5CB8');g.addColorStop(1,'#2B1A4A');}else{g.addColorStop(0,t.c2);g.addColorStop(1,t.c);}
+cx.beginPath();cx.arc(0,0,r,0,6.2832);cx.fillStyle=g;cx.fill();
+cx.lineWidth=4;cx.strokeStyle=t.trap?'#FF4D6D':'#fff';cx.stroke();
+cx.fillStyle='rgba(255,255,255,.5)';cx.beginPath();cx.ellipse(-r*0.38,-r*0.48,r*0.3,r*0.16,-0.6,0,6.2832);cx.fill();
+cx.textAlign='center';cx.textBaseline='middle';
+if(t.e){cx.font='26px sans-serif';cx.fillStyle='#fff';cx.fillText(t.e,0,2);}
+else{cx.font='900 '+(t.t.length>2?15:17)+'px '+FONT;cx.fillStyle=t.fc;cx.fillText(t.t,0,1);}
+cx.restore();
+}
+function drawPlayer(){
+var py=H-70;
+var tx=px,bd=1e9,i,d;
+for(i=0;i<items.length;i++){d=py-items[i].y;if(d>0){if(d<bd){bd=d;tx=items[i].x;}}}
+var lk=Math.max(-1,Math.min(1,(tx-px)/70))*3;
+cx.save();cx.translate(px,0);
+cx.fillStyle='rgba(0,0,0,.22)';cx.beginPath();cx.ellipse(0,py+44,48,8,0,0,6.2832);cx.fill();
+var bob=(!reduced)?Math.sin(now/180)*1.5:0;
+cx.beginPath();cx.arc(0,py-8+bob,25,0,6.2832);
+var fg=cx.createRadialGradient(-8,py-18,3,0,py-8,28);fg.addColorStop(0,'#FFE98A');fg.addColorStop(1,'#FFB700');
+cx.fillStyle=fg;cx.fill();cx.lineWidth=4;cx.strokeStyle='#0B3C5D';cx.stroke();
+var ey=py-12+bob;
+cx.fillStyle='#fff';cx.lineWidth=2;cx.strokeStyle='#0B3C5D';
+cx.beginPath();cx.ellipse(-9,ey,6,7.5,0,0,6.2832);cx.fill();cx.stroke();
+cx.beginPath();cx.ellipse(9,ey,6,7.5,0,0,6.2832);cx.fill();cx.stroke();
+cx.fillStyle='#0B3C5D';
+if(mood==='ouch'){cx.font='900 14px '+FONT;cx.textAlign='center';cx.textBaseline='middle';cx.fillText('×',-9,ey);cx.fillText('×',9,ey);}
+else{cx.beginPath();cx.arc(-9+lk*0.8,ey+1,3,0,6.2832);cx.fill();cx.beginPath();cx.arc(9+lk*0.8,ey+1,3,0,6.2832);cx.fill();}
+cx.lineWidth=3;cx.lineCap='round';cx.strokeStyle='#0B3C5D';cx.beginPath();
+if(mood==='ouch'){cx.arc(0,py+6+bob,6,3.3,6.1);}
+else if(mood==='yay'){cx.fillStyle='#8A2B2B';cx.moveTo(-9,py-1+bob);cx.quadraticCurveTo(0,py+14+bob,9,py-1+bob);cx.closePath();cx.fill();}
+else{cx.moveTo(-8,py+1+bob);cx.quadraticCurveTo(0,py+9+bob,8,py+1+bob);}
+cx.stroke();
+cx.beginPath();cx.moveTo(-46,py+6);cx.lineTo(46,py+6);cx.lineTo(36,py+42);cx.quadraticCurveTo(0,py+48,-36,py+42);cx.closePath();
+var bg=cx.createLinearGradient(0,py+6,0,py+46);bg.addColorStop(0,'#FF4B4B');bg.addColorStop(1,'#C4000F');
+cx.fillStyle=bg;cx.fill();cx.lineWidth=4;cx.strokeStyle='#0B3C5D';cx.lineJoin='round';cx.stroke();
+cx.fillStyle='rgba(255,255,255,.3)';rr(-40,py+9,80,6,3);cx.fill();
+cx.fillStyle='#fff';cx.font='italic 900 22px '+FONT;cx.textAlign='center';cx.textBaseline='middle';cx.fillText('FO',0,py+27);
+if(now<slowP){cx.font='26px sans-serif';cx.textAlign='center';cx.textBaseline='middle';cx.fillText('🐌',0,py-44);}
+if(shield){cx.strokeStyle='#FFE27A';cx.lineWidth=5;cx.setLineDash([10,7]);cx.beginPath();cx.arc(0,py+12,56,0,6.2832);cx.stroke();cx.setLineDash([]);}
+cx.restore();
+}
+function draw(dt){
+cx.save();
+if(shake>0){cx.translate((Math.random()-0.5)*8,(Math.random()-0.5)*8);}
+cx.clearRect(-20,-20,W+40,H+40);
+var i,p;
+cx.fillStyle='rgba(255,255,255,.16)';
+for(i=0;i<deco.length;i++){p=deco[i];cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.2832);cx.fill();}
+if(now<slowUntil){cx.fillStyle='rgba(160,255,230,.16)';cx.fillRect(0,0,W,H);}
+for(i=0;i<items.length;i++){drawItem(items[i]);}
+drawPlayer();
+for(i=0;i<parts.length;i++){p=parts[i];cx.globalAlpha=Math.max(0,Math.min(1,p.life*2));cx.fillStyle=p.c;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.2832);cx.fill();}
+cx.globalAlpha=1;
+cx.textAlign='center';cx.textBaseline='middle';cx.font='900 24px '+FONT;cx.lineWidth=5;cx.lineJoin='round';
+for(i=0;i<pops.length;i++){p=pops[i];cx.globalAlpha=Math.max(0,Math.min(1,p.life*1.6));cx.strokeStyle='rgba(11,60,93,.85)';cx.strokeText(p.t,p.x,p.y);cx.fillStyle=p.c;cx.fillText(p.t,p.x,p.y);}
+cx.globalAlpha=1;
+if(flash>0){cx.fillStyle='rgba(227,6,19,.3)';cx.fillRect(-20,-20,W+40,H+40);}
+cx.restore();
+}
+var CONF=['#FFD34D','#E30613','#7EE0C8','#fff','#FF7AB6','#7FD8FF'];
+function loop(ts){
+now=ts;
+var dt=Math.min((ts-last)/1000,0.05);if(!(dt>=0)){dt=0.016;}last=ts;
+if(run){step(dt);}
+if(cele>0){cele-=dt;if(!reduced){for(var c=0;c<3;c++){parts.push({x:Math.random()*W,y:-10,vx:(Math.random()-0.5)*80,vy:40+Math.random()*80,life:2,c:CONF[Math.floor(Math.random()*CONF.length)],r:3+Math.random()*3});}}}
+upd(dt);
+draw(dt);
+if(run){requestAnimationFrame(loop);}else{if(cele>0){requestAnimationFrame(loop);}}
+}
+function start(){
+fit();
+score=0;left=DUR;items=[];parts=[];pops=[];shield=false;slowUntil=0;acc=0;flash=0;shake=0;cele=0;streak=0;mult=1;mood='';moodT=0;px=W/2;tgt=W/2;slowP=0;lastS=-1;
+elS.textContent='0';elT.textContent=DUR;elM.textContent='';elBar.className='fo-nr-bar';elBarI.style.width='100%';elC.hidden=true;
+ovS.hidden=true;ovE.hidden=true;run=true;
+var a=ac();if(snd){if(a){try{a.resume();}catch(e){}}}
+last=performance.now();now=last;
+try{cv.focus({preventScroll:true});}catch(e){}
+tone(523,.1,'triangle',.15);tone(784,.16,'triangle',.15,.1);
+requestAnimationFrame(loop);
+}
+function mv(e){var r=cv.getBoundingClientRect();tgt=(e.clientX-r.left)*W/r.width;if(tgt<44){tgt=44;}if(tgt>W-44){tgt=W-44;}if(!run){px=tgt;}}
+stage.addEventListener('pointermove',mv);
+stage.addEventListener('pointerdown',mv);
+document.addEventListener('keydown',function(e){
+if(!run){return;}
+var k=e.key;
+if(k==='ArrowLeft'||k==='q'||k==='a'){keyL=true;e.preventDefault();}
+else if(k==='ArrowRight'||k==='d'){keyR=true;e.preventDefault();}
+});
+document.addEventListener('keyup',function(e){
+var k=e.key;
+if(k==='ArrowLeft'||k==='q'||k==='a'){keyL=false;}
+else if(k==='ArrowRight'||k==='d'){keyR=false;}
+});
+var bs=root.querySelectorAll('.fo-nr-btn');
+for(var b=0;b<bs.length;b++){bs[b].addEventListener('click',start);}
+var rz=0;
+window.addEventListener('resize',function(){if(rz){return;}rz=requestAnimationFrame(function(){rz=0;fit();if(!run){draw(0);}});});
+mkdeco();fit();now=performance.now();draw(0);
+if(!run){requestAnimationFrame(function(){fit();draw(0);});}
+})();
+</script>
 
-        <div class="action-card reveal" data-delay="100">
-          <div class="action-icon-wrap" style="--acolor: #00A0D6;">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M24 6L8 14v10c0 11 8 20 16 22 8-2 16-11 16-22V14L24 6z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
-              <path d="M17 24l5 5 10-9" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <h3 class="action-title">Vous défendre individuellement</h3>
-          <p class="action-text">Vous faites face à une sanction injuste, un licenciement ou un conflit avec votre hiérarchie ? Un représentant FO peut vous <strong>accompagner et vous assister</strong> lors des entretiens avec l'employeur.</p>
-          <div class="action-example">
-            <span class="ex-label">Exemple concret</span>
-            <span>Assistance à l'entretien préalable, contestation d'une mise à pied</span>
-          </div>
-        </div>
-
-        <div class="action-card reveal" data-delay="200">
-          <div class="action-icon-wrap" style="--acolor: #00A896;">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="8" y="10" width="32" height="28" rx="4" stroke="currentColor" stroke-width="3"/>
-              <path d="M16 20h16M16 27h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="38" cy="12" r="6" fill="currentColor"/>
-              <path d="M36 12h4M38 10v4" stroke="white" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <h3 class="action-title">Améliorer vos conditions de travail</h3>
-          <p class="action-text">Télétravail, horaires, charge de travail, sécurité… FO siège dans les instances et <strong>impose des discussions</strong> sur vos conditions de travail. Vos remontées de terrain font bouger les choses.</p>
-          <div class="action-example">
-            <span class="ex-label">Exemple concret</span>
-            <span>Accord télétravail, aménagement d'horaires, plan de prévention des risques</span>
-          </div>
-        </div>
-
-        <div class="action-card reveal" data-delay="300">
-          <div class="action-icon-wrap" style="--acolor: #E8202A;">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M24 8C15.163 8 8 15.163 8 24s7.163 16 16 16 16-7.163 16-16S32.837 8 24 8z" stroke="currentColor" stroke-width="3"/>
-              <path d="M24 16v8l5 3" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M8 8l4 4M40 8l-4 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity=".4"/>
-            </svg>
-          </div>
-          <h3 class="action-title">Vous informer en temps réel</h3>
-          <p class="action-text">Nouvelles lois, accords signés, résultats des négociations… FO vous tient informé via des <strong>communiqués réguliers</strong>. Vous savez ce qui se passe et ce qui a été obtenu pour vous.</p>
-          <div class="action-example">
-            <span class="ex-label">Exemple concret</span>
-            <span>Compte-rendu des réunions CSE, tracts explicatifs, notes d'information</span>
-          </div>
-        </div>
-
-        <div class="action-card reveal" data-delay="400">
-          <div class="action-icon-wrap" style="--acolor: #00A0D6;">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="18" cy="18" r="8" stroke="currentColor" stroke-width="3"/>
-              <circle cx="34" cy="18" r="8" stroke="currentColor" stroke-width="3"/>
-              <path d="M6 38c0-6.627 5.373-12 12-12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-              <path d="M28 26c3.5-1.3 7.5-1.3 11 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-              <path d="M22 38c0-3.5 2-6.6 5-8.3" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <h3 class="action-title">Porter votre voix collectivement</h3>
-          <p class="action-text">Vos préoccupations remontent jusqu'aux instances paritaires et aux directions. FO s'assure que <strong>vos intérêts sont représentés</strong> lors des grandes décisions : restructurations, plans de formation, politique RH.</p>
-          <div class="action-example">
-            <span class="ex-label">Exemple concret</span>
-            <span>Avis sur un plan de sauvegarde de l'emploi, consultation sur le DUERP</span>
-          </div>
-        </div>
-
-        <div class="action-card reveal" data-delay="500">
-          <div class="action-icon-wrap" style="--acolor: #00A896;">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M14 24l6 6 14-14" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="3"/>
-            </svg>
-          </div>
-          <h3 class="action-title">Vous conseiller gratuitement</h3>
-          <p class="action-text">Question sur vos droits, votre contrat, une clause qui vous semble floue ? Les représentants FO répondent à vos questions et vous orientent. Un <strong>accompagnement personnalisé</strong>, confidentiel et sans engagement.</p>
-          <div class="action-example">
-            <span class="ex-label">Exemple concret</span>
-            <span>Conseil sur la rupture conventionnelle, explication d'une clause de mobilité</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- VOS REPRÉSENTANTS -->
-  <section class="section-qui" id="qui">
-    <div class="container">
-      <div class="section-header reveal">
-        <p class="section-eyebrow">Vos interlocuteurs</p>
-        <h2 class="section-title">Qui vous <span class="highlight-teal">représente ?</span></h2>
-        <p class="section-intro">Plusieurs types de représentants agissent pour vous selon leurs attributions. Voici comment les identifier et ce que vous pouvez attendre de chacun.</p>
-      </div>
-
-      <div class="reps-list">
-
-        <div class="rep-row reveal" data-delay="0">
-          <div class="rep-badge" style="--badge-color: #E8202A;">CSE</div>
-          <div class="rep-info">
-            <h3>Comité Social et Économique</h3>
-            <p>Les élus CSE sont vos représentants <strong>élus par les salariés</strong>. Ils siègent dans l'instance principale et ont un droit de regard sur les décisions économiques, sociales et les conditions de travail de l'entreprise. Ils peuvent exercer un droit d'alerte en cas de danger grave.</p>
-          </div>
-          <div class="rep-contact">
-            <span class="rep-how">Comment est-il nommé ?</span>
-            <span>Élu au suffrage direct par l'ensemble des salariés, lors des élections professionnelles organisées tous les 4 ans</span>
-          </div>
-        </div>
-
-        <div class="rep-row reveal" data-delay="100">
-          <div class="rep-badge" style="--badge-color: #00A0D6;">DS</div>
-          <div class="rep-info">
-            <h3>Délégué Syndical</h3>
-            <p>Le délégué syndical est <strong>désigné par FO</strong> pour négocier les accords collectifs avec la direction. Il signe (ou refuse de signer) les accords au nom du syndicat. C'est lui qui porte les revendications lors des NAO et des négociations thématiques.</p>
-          </div>
-          <div class="rep-contact">
-            <span class="rep-how">Comment est-il nommé ?</span>
-            <span>Désigné par le syndicat FO parmi les candidats ayant obtenu au moins 10 % aux dernières élections professionnelles</span>
-          </div>
-        </div>
-
-        <div class="rep-row reveal" data-delay="200">
-          <div class="rep-badge" style="--badge-color: #00A896;">CSSCT</div>
-          <div class="rep-info">
-            <h3>Commission Santé, Sécurité et Conditions de Travail</h3>
-            <p>Les membres de la CSSCT traitent spécifiquement des <strong>risques professionnels, accidents du travail et maladies professionnelles</strong>. Ils inspectent les lieux de travail, enquêtent sur les incidents et proposent des améliorations concrètes.</p>
-          </div>
-          <div class="rep-contact">
-            <span class="rep-how">Comment est-il nommé ?</span>
-            <span>Désigné par le CSE parmi ses membres élus, sur proposition des organisations syndicales représentatives</span>
-          </div>
-        </div>
-
-        <div class="rep-row reveal" data-delay="300">
-          <div class="rep-badge" style="--badge-color: #E8202A;">RSS</div>
-          <div class="rep-info">
-            <h3>Représentant de Section Syndicale</h3>
-            <p>Le RSS est le <strong>relais local de FO</strong> dans l'entreprise. Il diffuse l'information syndicale, organise des réunions et fait le lien entre les adhérents et les représentants. C'est souvent lui que vous rencontrerez en premier.</p>
-          </div>
-          <div class="rep-contact">
-            <span class="rep-how">Comment est-il nommé ?</span>
-            <span>Désigné librement par le syndicat FO, sans condition de score électoral, dans toute entreprise d'au moins 50 salariés</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- BUREAU -->
-  <section class="section-bureau" id="bureau">
-    <div class="container">
-      <div class="section-header reveal">
-        <p class="section-eyebrow">Notre équipe</p>
-        <h2 class="section-title">Le <span class="highlight-red">bureau</span> FO Énergie UFPI</h2>
-        <p class="section-intro">Cliquez sur un membre du bureau pour découvrir sa présentation et ses coordonnées directes.</p>
-      </div>
-
-      <div class="bureau-grid">
-
-        <div class="bureau-card reveal" data-delay="0" data-member="0">
-          <div class="bureau-avatar">
-            <div class="avatar-placeholder">
-              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="40" cy="30" r="18" fill="#D0D0D0"/>
-                <path d="M10 72c0-16.569 13.431-30 30-30s30 13.431 30 30" fill="#D0D0D0"/>
-              </svg>
-            </div>
-          </div>
-          <div class="bureau-info">
-            <h3 class="bureau-name">Prénom Nom</h3>
-            <p class="bureau-role">Secrétaire Général</p>
-            <div class="bureau-contacts">
-              <span class="bureau-contact"><span class="contact-icon">✉</span> prenom.nom@fo-energie.fr</span>
-              <span class="bureau-contact"><span class="contact-icon">📞</span> 06 XX XX XX XX</span>
-            </div>
-          </div>
-          <div class="bureau-card-hover">Voir la fiche</div>
-        </div>
-
-        <div class="bureau-card reveal" data-delay="100" data-member="1">
-          <div class="bureau-avatar">
-            <div class="avatar-placeholder">
-              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="40" cy="30" r="18" fill="#D0D0D0"/>
-                <path d="M10 72c0-16.569 13.431-30 30-30s30 13.431 30 30" fill="#D0D0D0"/>
-              </svg>
-            </div>
-          </div>
-          <div class="bureau-info">
-            <h3 class="bureau-name">Prénom Nom</h3>
-            <p class="bureau-role">Secrétaire Général Adjoint</p>
-            <div class="bureau-contacts">
-              <span class="bureau-contact"><span class="contact-icon">✉</span> prenom.nom@fo-energie.fr</span>
-              <span class="bureau-contact"><span class="contact-icon">📞</span> 06 XX XX XX XX</span>
-            </div>
-          </div>
-          <div class="bureau-card-hover">Voir la fiche</div>
-        </div>
-
-        <div class="bureau-card reveal" data-delay="200" data-member="2">
-          <div class="bureau-avatar">
-            <div class="avatar-placeholder">
-              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="40" cy="30" r="18" fill="#D0D0D0"/>
-                <path d="M10 72c0-16.569 13.431-30 30-30s30 13.431 30 30" fill="#D0D0D0"/>
-              </svg>
-            </div>
-          </div>
-          <div class="bureau-info">
-            <h3 class="bureau-name">Prénom Nom</h3>
-            <p class="bureau-role">Trésorier</p>
-            <div class="bureau-contacts">
-              <span class="bureau-contact"><span class="contact-icon">✉</span> prenom.nom@fo-energie.fr</span>
-              <span class="bureau-contact"><span class="contact-icon">📞</span> 06 XX XX XX XX</span>
-            </div>
-          </div>
-          <div class="bureau-card-hover">Voir la fiche</div>
-        </div>
-
-        <div class="bureau-card reveal" data-delay="300" data-member="3">
-          <div class="bureau-avatar">
-            <div class="avatar-placeholder">
-              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="40" cy="30" r="18" fill="#D0D0D0"/>
-                <path d="M10 72c0-16.569 13.431-30 30-30s30 13.431 30 30" fill="#D0D0D0"/>
-              </svg>
-            </div>
-          </div>
-          <div class="bureau-info">
-            <h3 class="bureau-name">Prénom Nom</h3>
-            <p class="bureau-role">Secrétaire</p>
-            <div class="bureau-contacts">
-              <span class="bureau-contact"><span class="contact-icon">✉</span> prenom.nom@fo-energie.fr</span>
-              <span class="bureau-contact"><span class="contact-icon">📞</span> 06 XX XX XX XX</span>
-            </div>
-          </div>
-          <div class="bureau-card-hover">Voir la fiche</div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- MODALE BUREAU -->
-  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-hidden="true">
-    <div class="modal-box">
-      <button class="modal-close" id="modalClose" aria-label="Fermer">✕</button>
-      <div class="modal-content">
-        <div class="modal-avatar">
-          <div class="avatar-placeholder avatar-large">
-            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="30" r="18" fill="#D0D0D0"/>
-              <path d="M10 72c0-16.569 13.431-30 30-30s30 13.431 30 30" fill="#D0D0D0"/>
-            </svg>
-          </div>
-        </div>
-        <div class="modal-details">
-          <p class="modal-role" id="modalRole">Secrétaire Général</p>
-          <h2 class="modal-name" id="modalName">Prénom Nom</h2>
-          <p class="modal-bio" id="modalBio">Texte de présentation à compléter. Décrivez ici le parcours, les missions et l'engagement de ce membre du bureau au sein de FO Énergie UFPI.</p>
-          <div class="modal-contacts">
-            <a class="modal-contact-item" id="modalEmail" href="#">
-              <span class="modal-contact-icon">✉</span>
-              <span id="modalEmailText">prenom.nom@fo-energie.fr</span>
-            </a>
-            <a class="modal-contact-item" id="modalPhone" href="#">
-              <span class="modal-contact-icon">📞</span>
-              <span id="modalPhoneText">06 XX XX XX XX</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- FAQ -->
-  <section class="section-faq" id="faq">
-    <div class="container">
-      <div class="section-header reveal">
-        <p class="section-eyebrow">Vos questions</p>
-        <h2 class="section-title">Vous vous demandez <span class="highlight-red">si FO est fait pour vous ?</span></h2>
-        <p class="section-intro">Voici les questions que se posent souvent les agents qui envisagent de nous rejoindre.</p>
-      </div>
-
-      <div class="faq-grid">
-
-        <div class="faq-item reveal" data-delay="0">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-icon">?</span>
-            <span>Adhérer à FO, est-ce que ça m'engage à quelque chose ?</span>
-            <span class="faq-chevron">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Adhérer à FO, c'est simplement <strong>rejoindre un syndicat indépendant</strong> qui défend vos intérêts. Vous n'avez aucune obligation de participer à des actions ou de militer. Vous bénéficiez d'un accompagnement, d'informations et d'un soutien en cas de besoin — c'est tout.</p>
-          </div>
-        </div>
-
-        <div class="faq-item reveal" data-delay="100">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-icon">?</span>
-            <span>Mon employeur peut-il savoir que je suis syndiqué ?</span>
-            <span class="faq-chevron">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Non. L'appartenance syndicale est une information <strong>strictement confidentielle</strong>, protégée par la loi. Votre employeur n'a pas le droit de chercher à connaître votre appartenance syndicale, ni de vous discriminer pour ce motif. La discrimination syndicale est un délit.</p>
-          </div>
-        </div>
-
-        <div class="faq-item reveal" data-delay="200">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-icon">?</span>
-            <span>Est-ce que FO défend aussi les non-syndiqués ?</span>
-            <span class="faq-chevron">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Oui. Les accords collectifs négociés par FO s'appliquent à <strong>tous les salariés</strong>, syndiqués ou non. C'est le principe même de la représentation collective. En revanche, pour un accompagnement individuel (assistance lors d'un entretien, conseil personnalisé), adhérer à FO vous garantit un soutien plus direct et prioritaire.</p>
-          </div>
-        </div>
-
-        <div class="faq-item reveal" data-delay="300">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-icon">?</span>
-            <span>Combien coûte l'adhésion à FO ?</span>
-            <span class="faq-chevron">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>La cotisation syndicale représente environ <strong>1% de votre salaire mensuel net</strong>. Elle est <strong>déductible des impôts à 66%</strong>, ce qui réduit considérablement son coût réel. Pour en connaître le montant exact pour votre situation, contactez directement votre section syndicale FO.</p>
-          </div>
-        </div>
-
-        <div class="faq-item reveal" data-delay="400">
-          <button class="faq-question" aria-expanded="false">
-            <span class="faq-q-icon">?</span>
-            <span>Pourquoi FO plutôt qu'un autre syndicat ?</span>
-            <span class="faq-chevron">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>FO se distingue par son <strong>indépendance totale</strong> vis-à-vis des partis politiques et du patronat. FO Énergie UFPI est spécialisée dans votre secteur : ses représentants connaissent vos métiers, vos conventions collectives et les enjeux propres aux industries de l'énergie. Ce n'est pas un syndicat généraliste.</p>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA REJOINS-NOUS -->
-  <section class="section-rejoins" id="rejoins">
-    <div class="container">
-      <div class="rejoins-inner reveal">
-        <div class="rejoins-text">
-          <p class="section-eyebrow" style="text-align:left;">Prochaine étape</p>
-          <h2 class="rejoins-title">Rejoindre FO Énergie UFPI</h2>
-          <p class="rejoins-subtitle">Prenez contact avec votre section syndicale locale. Un représentant vous répondra, sans engagement, pour vous expliquer comment FO peut vous accompagner dans votre situation.</p>
-          <ul class="rejoins-points">
-            <li><span class="point-check">✓</span> Adhésion simple et confidentielle</li>
-            <li><span class="point-check">✓</span> Cotisation déductible des impôts</li>
-            <li><span class="point-check">✓</span> Accompagnement personnalisé</li>
-            <li><span class="point-check">✓</span> Syndicat indépendant, spécialisé énergie</li>
-          </ul>
-          <div class="rejoins-btns">
-            <a href="mailto:contact@fo-energie.fr" class="btn-rejoins btn-primary">Nous contacter</a>
-            <a href="#concret" class="btn-rejoins btn-secondary">Revoir nos actions</a>
-          </div>
-        </div>
-        <div class="rejoins-visual">
-          <a href="https://www.fnem-fo.org/" target="_blank" rel="noopener noreferrer" class="rejoins-fo-link">
-            <img src="LOGO_FO.png" alt="Force Ouvrière — fnem-fo.org" class="rejoins-fo-logo" />
-          </a>
-          <div class="rejoins-quote">
-            <p>"Un syndicat fort, c'est la garantie que votre voix compte dans l'entreprise."</p>
-            <span class="rejoins-devise">— Agir, ne pas subir !</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="logo_fo_ufpi.jpeg" alt="FO Énergie UFPI" class="footer-logo" />
-        <p class="footer-devise"><em>Agir, ne pas subir !</em></p>
-      </div>
-      <div class="footer-links">
-        <p class="footer-section-title">Navigation</p>
-        <a href="#concret">Ce qu'on fait pour vous</a>
-        <a href="#qui">Vos représentants</a>
-        <a href="#faq">Vos questions</a>
-        <a href="#rejoins">Nous rejoindre</a>
-      </div>
-      <div class="footer-contact">
-        <p class="footer-section-title">Contact</p>
-        <p>FO Énergie UFPI</p>
-        <p>Fédération Nationale des Industries<br />Électriques, Gazières et du Pétrole — FO</p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2024 FO Énergie UFPI — Tous droits réservés</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+<script>
+/* Ouverture le 24 décembre 2026. Pour tester avant : ajouter ?acces=1 à l'adresse. */
+(function(){
+var g=document.getElementById('fo-nr');
+if(!g){return;}
+var ouvert=false;
+if(new Date()>=new Date(2026,11,24,0,0,0)){ouvert=true;}
+if(location.search.indexOf('acces=1')>-1){ouvert=true;}
+if(ouvert){return;}
+g.style.display='none';
+var intro=document.querySelector('main .intro');
+if(intro){intro.style.display='none';}
+var n=document.querySelector('.fo-nr-note');
+if(n){n.style.display='none';}
+var m=document.createElement('div');
+m.className='fo-nr-lock';
+m.innerHTML='<div class="fo-nr-lock-ico" aria-hidden="true">🎁</div><h2>Ce défi est un cadeau de Noël</h2><p>Il s’ouvrira le 24 décembre. Rendez-vous dans la case 24 du calendrier de l’Avent !</p><a href="https://fo-ufpi.fr/calendrier-avent/">Voir le calendrier de l’Avent</a>';
+g.parentNode.insertBefore(m,g);
+})();
+</script>
 </body>
 </html>
